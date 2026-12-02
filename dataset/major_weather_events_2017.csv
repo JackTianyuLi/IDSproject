@@ -1,0 +1,20 @@
+event_id,event_name,event_type,start_date,end_date,affected_states,source,geography_status
+E01,Southern Tornado Outbreak and Western Storms (January 2017),Severe Storm,2017-01-20,2017-01-22,,NOAA NCEI Billion-Dollar Weather and Climate Disasters (archived),not_verified
+E02,California Flooding (February 2017),Flooding,2017-02-08,2017-02-22,,NOAA NCEI Billion-Dollar Weather and Climate Disasters (archived),not_verified
+E03,Central/Southeast Tornado Outbreak (March 2017),Severe Storm,2017-02-28,2017-03-01,,NOAA NCEI Billion-Dollar Weather and Climate Disasters (archived),not_verified
+E04,Midwest Tornado Outbreak (March 2017),Severe Storm,2017-03-06,2017-03-08,,NOAA NCEI Billion-Dollar Weather and Climate Disasters (archived),not_verified
+E05,Southeast Freeze (March 2017),Freeze,2017-03-14,2017-03-16,,NOAA NCEI Billion-Dollar Weather and Climate Disasters (archived),not_verified
+E06,South/Southeast Severe Weather (March 2017),Severe Storm,2017-03-26,2017-03-28,,NOAA NCEI Billion-Dollar Weather and Climate Disasters (archived),not_verified
+E07,Southeast Severe Weather and Tornadoes (April 2017),Severe Storm,2017-04-04,2017-04-06,,NOAA NCEI Billion-Dollar Weather and Climate Disasters (archived),not_verified
+E08,South and Southeast Severe Weather (April 2017),Severe Storm,2017-04-20,2017-04-22,,NOAA NCEI Billion-Dollar Weather and Climate Disasters (archived),not_verified
+E09,Missouri and Arkansas Flooding and Central Severe Weather (May 2017),Flooding,2017-04-25,2017-05-07,,NOAA NCEI Billion-Dollar Weather and Climate Disasters (archived),not_verified
+E10,Colorado Hail Storm and Central Severe Weather (May 2017),Severe Storm,2017-05-08,2017-05-11,,NOAA NCEI Billion-Dollar Weather and Climate Disasters (archived),not_verified
+E11,North Central Severe Weather and Tornadoes (May 2017),Severe Storm,2017-05-15,2017-05-18,,NOAA NCEI Billion-Dollar Weather and Climate Disasters (archived),not_verified
+E12,Minnesota Hail Storm and Upper Midwest Severe Weather (June 2017),Severe Storm,2017-06-09,2017-06-11,,NOAA NCEI Billion-Dollar Weather and Climate Disasters (archived),not_verified
+E13,Midwest Severe Weather (June 2017),Severe Storm,2017-06-12,2017-06-16,,NOAA NCEI Billion-Dollar Weather and Climate Disasters (archived),not_verified
+E14,Midwest Severe Weather (June 2017),Severe Storm,2017-06-27,2017-06-29,,NOAA NCEI Billion-Dollar Weather and Climate Disasters (archived),not_verified
+E15,Hurricane Harvey (August 2017),Tropical Cyclone,2017-08-25,2017-08-31,,NOAA NCEI Billion-Dollar Weather and Climate Disasters (archived),not_verified
+E16,Hurricane Irma (September 2017),Tropical Cyclone,2017-09-06,2017-09-12,,NOAA NCEI Billion-Dollar Weather and Climate Disasters (archived),not_verified
+E17,Hurricane Maria (September 2017),Tropical Cyclone,2017-09-19,2017-09-21,,NOAA NCEI Billion-Dollar Weather and Climate Disasters (archived),not_verified
+E18,"Western Wildfires, California Firestorm (Summer-Fall 2017)",Wildfire,2017-06-01,2017-12-31,,NOAA NCEI Billion-Dollar Weather and Climate Disasters (archived),not_verified
+E19,"North Dakota, South Dakota and Montana Drought (Spring-Fall 2017)",Drought,2017-03-01,2017-12-31,,NOAA NCEI Billion-Dollar Weather and Climate Disasters (archived),not_verified

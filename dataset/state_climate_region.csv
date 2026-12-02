@@ -1,0 +1,50 @@
+state,climate_region
+CT,Northeast
+ME,Northeast
+MA,Northeast
+NH,Northeast
+RI,Northeast
+VT,Northeast
+PA,Northeast
+NJ,Northeast
+NY,Northeast
+MD,Northeast
+DC,Northeast
+DE,Northeast
+VA,Southeast
+NC,Southeast
+SC,Southeast
+GA,Southeast
+FL,Southeast
+AL,Southeast
+OH,Ohio Valley
+IN,Ohio Valley
+MO,Ohio Valley
+IL,Ohio Valley
+WV,Ohio Valley
+KY,Ohio Valley
+TN,Ohio Valley
+WA,Northwest
+OR,Northwest
+ID,Northwest
+NV,West
+CA,West
+UT,Southwest
+AZ,Southwest
+NM,Southwest
+CO,Southwest
+MN,Upper Midwest
+IA,Upper Midwest
+WI,Upper Midwest
+MI,Upper Midwest
+TX,South
+OK,South
+AR,South
+LA,South
+MS,South
+KS,South
+MT,Northern Rockies and Plains
+ND,Northern Rockies and Plains
+SD,Northern Rockies and Plains
+WY,Northern Rockies and Plains
+NE,Northern Rockies and Plains

@@ -1,0 +1,65 @@
+state,rows,stations,mapped,climate_region
+AK,18627,71,False,
+BC,1584,6,False,
+ON,1584,6,False,
+HI,1568,6,False,
+AB,528,2,False,
+NB,528,2,False,
+NL,528,2,False,
+NS,528,2,False,
+PR,518,2,False,
+VI,518,2,False,
+MB,264,1,False,
+NT,264,1,False,
+PE,264,1,False,
+QC,264,1,False,
+GU,262,1,False,
+MP,261,1,False,
+UT,31642,120,True,Southwest
+MT,27662,105,True,Northern Rockies and Plains
+CA,27203,104,True,West
+OR,26062,99,True,Northwest
+CO,23686,90,True,Southwest
+WY,23684,90,True,Northern Rockies and Plains
+WA,23665,90,True,Northwest
+ID,21592,82,True,Northwest
+TX,15128,58,True,South
+NV,12102,46,True,West
+FL,10159,39,True,Southeast
+NY,7549,29,True,Northeast
+NM,7344,28,True,Southwest
+MI,7287,28,True,Upper Midwest
+AZ,6808,26,True,Southwest
+OH,6253,24,True,Ohio Valley
+PA,5730,22,True,Northeast
+KS,5468,21,True,South
+NC,5209,20,True,Southeast
+WI,4952,19,True,Upper Midwest
+NE,4697,18,True,Northern Rockies and Plains
+GA,4695,18,True,Southeast
+MO,4695,18,True,Ohio Valley
+MA,4682,18,True,Northeast
+SD,4437,17,True,Northern Rockies and Plains
+IL,4432,17,True,Ohio Valley
+LA,4423,17,True,South
+VA,4173,16,True,Southeast
+OK,4168,16,True,South
+AR,4162,16,True,South
+MN,3912,15,True,Upper Midwest
+IA,3911,15,True,Upper Midwest
+AL,3908,15,True,Southeast
+SC,3383,13,True,Southeast
+IN,3127,12,True,Ohio Valley
+MS,2872,11,True,South
+ME,2866,11,True,Northeast
+NJ,2860,11,True,Northeast
+ND,2613,10,True,Northern Rockies and Plains
+KY,2609,10,True,Ohio Valley
+WV,2608,10,True,Ohio Valley
+TN,2356,9,True,Ohio Valley
+CT,2084,8,True,Northeast
+NH,1820,7,True,Northeast
+MD,1564,6,True,Northeast
+VT,1302,5,True,Northeast
+RI,781,3,True,Northeast
+DE,522,2,True,Northeast
