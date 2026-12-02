@@ -1,0 +1,7 @@
+Check,Count
+Invalid temperature,11
+Invalid precipitation,0
+Unmapped climate region,28090
+Missing TMIN,1344
+Missing TMAX,1273
+Missing PRCP,1972
